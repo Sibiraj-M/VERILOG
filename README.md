@@ -16,7 +16,7 @@ for design in 050.*.v 051.*.v; do
 done
 ```
 
-The [testbench](4.combinational%20circuits_2/052.Ripple%20Carry%20Adder%20tb.v) assigns 15 and 2 to the one-bit `cin`. Verilog keeps only the low bit, giving 1 and 0 respectively. For the final vector, 4 + 12 + 0 gives a four-bit sum of 0 and a final carry of 1. Read `carry[3]` for the final carry.
+The [self-checking testbench](4.combinational%20circuits_2/052.Ripple%20Carry%20Adder%20tb.v) tries all 512 combinations of two four-bit operands and a one-bit carry input. It compares `{carry[3], sum}` against a five-bit reference addition. Both implementations passed separately in Verilator 5.054. The test checks the final result and carry out. It does not check the internal propagation delay.
 
 ## Browse by topic
 

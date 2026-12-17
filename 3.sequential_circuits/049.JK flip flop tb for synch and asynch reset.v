@@ -1,3 +1,4 @@
+module tb;
 reg j,k,clk,rst;
 wire q;
 jk_flip j1(.clk(clk),.rst(rst),.j(j),.k(k),.q(q));
@@ -6,7 +7,7 @@ always begin
   #2 rst=~rst;
 end
  initial begin
-   $monitor("%t:clk=%0d,rst=%0d,s=%0d,r=%0d,q=%0d",$time,clk,rst,j,k,q);
+   $monitor("%t:clk=%0d,rst=%0d,j=%0d,k=%0d,q=%0d",$time,clk,rst,j,k,q);
  end
   initial begin 
     clk=0;rst=0;
