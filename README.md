@@ -1,5 +1,7 @@
 # Verilog RTL and testbenches
 
+[Sibiraj M · RTL & Verification Portfolio](https://github.com/Sibiraj-M/Protocol/blob/main/PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/sibirajmuhunthan/)
+
 Compare two ways to wire a four-bit ripple-carry adder, then inspect how a carry propagates from one stage to the next.
 
 ## Run the ripple-carry example
